@@ -1,1 +1,2 @@
-# Data-Visualization-Assignment-1
+# Data-Visualization-Assignment-1 
+Exercise 3
